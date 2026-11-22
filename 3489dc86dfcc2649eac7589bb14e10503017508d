@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "205633f0_1d3d895d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3917
+      },
+      "writtenOn": "2026-11-22T16:27:36Z",
+      "side": 1,
+      "message": "for now tested on wade - and fixes country selection \u0026 5GHz",
+      "revId": "3489dc86dfcc2649eac7589bb14e10503017508d",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
