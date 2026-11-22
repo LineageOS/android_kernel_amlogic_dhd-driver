@@ -615,6 +615,10 @@ int wldev_set_country(
 	if (!country_code)
 		return -1;
 	error = dhd_conf_country(dhd, "country", country_code);
+	if (!error && dhd->conf) {
+		strlcpy(dhd->conf->user_ccode, country_code,
+			sizeof(dhd->conf->user_ccode));
+	}
 	dhd_bus_country_set(dev, &dhd->dhd_cspec, notify);
 	printf("%s: set country for %s as %s rev %d\n",
 		__FUNCTION__, country_code, dhd->dhd_cspec.ccode, dhd->dhd_cspec.rev);

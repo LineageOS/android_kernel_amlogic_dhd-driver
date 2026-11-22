@@ -221,6 +221,7 @@ typedef struct dhd_conf {
 	int bw_cap[2];
 	int mapsta_mode;
 	wl_country_t cspec;
+	char user_ccode[WLC_CNTRY_BUF_SZ];
 	uint roam_off;
 	uint roam_off_suspend;
 	int roam_trigger[2];
