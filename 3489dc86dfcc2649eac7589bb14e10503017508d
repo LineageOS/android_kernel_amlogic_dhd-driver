@@ -33,6 +33,24 @@
       "message": "eugh why does it say \"executable\"",
       "revId": "3489dc86dfcc2649eac7589bb14e10503017508d",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "148a02c0_f156f6fd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 16185
+      },
+      "writtenOn": "2026-11-22T17:05:43Z",
+      "side": 1,
+      "message": "because these files have +x, they shouldn\u0027t but that would be a follow up commit (which idk if I even want to do).",
+      "parentUuid": "aaf63156_c1301744",
+      "revId": "3489dc86dfcc2649eac7589bb14e10503017508d",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
