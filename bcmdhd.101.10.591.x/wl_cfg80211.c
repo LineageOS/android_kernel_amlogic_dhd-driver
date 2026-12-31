@@ -13240,6 +13240,12 @@ static s32 wl_setup_wiphy(struct wireless_dev *wdev, struct device *sdiofunc_dev
 	}
 //#endif /* defined(BCMDONGLEHOST) && KERNEL >= 3, 4, 0 || defined(WL_COMPAT_WIRELESS)) */
 
+#if defined(WLFBT) && (LINUX_VERSION_CODE >= KERNEL_VERSION(3, 10, 0))
+	/* wpa_supplicant selects FT AKMs only if update_ft_ies is supported */
+	wl_cfg80211_ops.update_ft_ies = dhd_conf_fbt_chip(dhd) ?
+		wl_cfg80211_update_ft_ies : NULL;
+#endif /* WLFBT && LINUX_VERSION_CODE >= KERNEL_VERSION(3, 10, 0) */
+
 	wdev->wiphy =
 	    wiphy_new(&wl_cfg80211_ops, sizeof(struct bcm_cfg80211));
 	if (unlikely(!wdev->wiphy)) {

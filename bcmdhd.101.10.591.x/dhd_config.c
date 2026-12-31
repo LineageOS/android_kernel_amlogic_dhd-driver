@@ -316,6 +316,19 @@ dhd_conf_extsae_chip(dhd_pub_t *dhd)
 
 	return true;
 }
+
+bool
+dhd_conf_fbt_chip(dhd_pub_t *dhd)
+{
+	uint chip = dhd->conf->chip;
+
+	/* Firmware is built without fbt and rejects FT AKMs */
+	if (chip == BCM4356_CHIP_ID) {
+		return false;
+	}
+
+	return true;
+}
 #endif
 
 #ifdef BCMSDIO

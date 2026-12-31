@@ -409,6 +409,7 @@ bool dhd_conf_legacy_cto_chip(uint16 chip);
 bool dhd_conf_legacy_chip_check(dhd_pub_t *dhd);
 bool dhd_conf_new_chip_check(dhd_pub_t *dhd);
 bool dhd_conf_extsae_chip(dhd_pub_t *dhd);
+bool dhd_conf_fbt_chip(dhd_pub_t *dhd);
 #endif
 void dhd_conf_set_path_params(dhd_pub_t *dhd, char *fw_path, char *nv_path);
 int dhd_conf_set_intiovar(dhd_pub_t *dhd, int ifidx, uint cmd, char *name,
